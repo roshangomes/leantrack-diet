@@ -2,6 +2,8 @@
 
 A minimalist, iPhone-installable Progressive Web App (PWA) for tracking daily calories, protein, water, workouts burned, and body composition reports (InBody / DEXA / smart scale) with Supabase cloud sync.
 
+**Live App:** [leantrack-diet.vercel.app](https://leantrack-diet.vercel.app) · *(iPhone: open in Safari → Share → Add to Home Screen)*
+
 ## Features
 
 - **Installable iPhone PWA**: Opens full-screen from Safari (**Share → Add to Home Screen**) with no Apple Developer account required.
